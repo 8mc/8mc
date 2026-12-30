@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00E5,50:9D00FF,100:00F0FF&height=220&section=header&text=8mc&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Frontend%20%2F%20Web%20Developer&descAlignY=58&descSize=20" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00E5,50:9D00FF,100:00F0FF&height=220&section=header&text=8mc&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20small%20worlds%20%26%20fixing%20quiet%20bugs&descAlignY=58&descSize=18" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=2200&pause=600&color=FF00E5&center=true&vCenter=true&width=700&lines=BOOTING+8mc.exe...;LOADING+MODULES%3A+coffee.dll%2C+css.sys%2C+bugs.exe;CONNECTING+TO+MAINFRAME...;ACCESS+GRANTED." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=20&duration=2200&pause=600&color=FF00E5&center=true&vCenter=true&width=760&lines=BOOTING+8mc.exe...;LOADING+coffee.dll%2C+css.sys%2C+curiosity.exe;SCANNING+low-star+repos+for+quiet+bugs...;ACCESS+GRANTED." alt="Typing SVG" />
 
 ![Profile Views](https://komarev.com/ghpvc/?username=8mc&style=for-the-badge&color=9D00FF&label=INTRUDERS+DETECTED)
 
@@ -10,7 +10,71 @@
 
 <br/>
 
-## `$ neofetch`
+> 你好，我是 **8MC**。从 2021 年开始在 GitHub 上造小世界、修小 Bug。
+>
+> 这不是一份简历，是一台**可以点开的终端** —— 下面每条命令都能展开执行。
+
+<br/>
+
+<details>
+<summary><b>$ whoami</b> &nbsp;·&nbsp; 关于这台机器背后的人</summary>
+
+```text
+user       8mc (8MC)
+joined     2021-09-12
+public     19 repos · 0 gists · hireable: true
+blog       https://bad.news/
+focus      前端 / 交互 / 把奇怪的念头做成能跑的东西
+```
+
+偏爱那些「有点好玩、不太正当、但确实能用」的项目：
+写给浏览器里的离线小工具、能自己运转起来的小世界，以及给无人问津的开源仓库补上那个一直没人修的 Bug。
+
+</details>
+
+<details>
+<summary><b>$ ls ./worlds</b> &nbsp;·&nbsp; 我造过的小世界</summary>
+
+| 项目 | 它在做什么 |
+| :--- | :--- |
+| [ARK · 人类知识永续方舟](https://github.com/8mc/ark) | 创世封印 `ark1:6aab892e...`，把人类知识装进一台离线方舟 |
+| [桃源乡](https://github.com/8mc/taoyuan) | 像素 + 中国风的文字版田园模拟经营，灵感来自星露谷物语 |
+| [Gravity](https://github.com/8mc/Gravity) | 太阳系模拟器（中文版），把轨道交给物理定律 |
+| [terraink](https://github.com/8mc/terraink) | 创建独特且可定制地图海报的制图引擎 |
+
+</details>
+
+<details>
+<summary><b>$ ls ./tools</b> &nbsp;·&nbsp; 我造过的小工具</summary>
+
+| 项目 | 它在做什么 |
+| :--- | :--- |
+| [2FA](https://github.com/8mc/2FA) | 在浏览器里把一个密钥算成实时 6 位验证码：无服务器、无注册、无数据库 |
+| [files.md](https://github.com/8mc/files.md) | 一个私密、安静的 `.md` 思考空间 |
+| [flow](https://github.com/8mc/flow) | 基于浏览器的 ePub 阅读器 |
+| [nodewarden](https://github.com/8mc/nodewarden) | 跑在 Cloudflare Workers 上的 Bitwarden 兼容服务 |
+| [epic-blog](https://github.com/8mc/epic-blog) | 用 Next.js + TypeScript + MDX 搭的可扩展博客 |
+| [one-ip](https://github.com/8mc/one-ip) | 一个 TypeScript 小项目 |
+
+</details>
+
+<details>
+<summary><b>$ ./compute-village --status</b> &nbsp;·&nbsp; 算力下乡日志</summary>
+
+专挑 Star 少、Issue 没人回、但确实能本地复现的仓库，把那个一直悬着的 Bug 修掉。
+
+```diff
++ [2026-12-28] seerai/godal#44                  PrimeMeridian() 释放了 GDAL 内部指针 → 进程崩溃（1 Star，2012–2026 持续维护）
++ [2026-12-30] GPCCA/pyGPCCA#90                 -W / PYTHONWARNINGS 下 warnings 未导入 → NameError（30 Star）
++ [2026-12-30] iamchathu/changeset-conventional-commits#58  包目录前缀与正则元字符误匹配（30 Star）
+```
+
+> 算力下乡，不挑地儿。每个补丁都带复现步骤和回归测试。
+
+</details>
+
+<details>
+<summary><b>$ neofetch</b> &nbsp;·&nbsp; 系统信息</summary>
 
 ```
         ▄▄▄▄▄▄▄            8mc@the-matrix
@@ -24,22 +88,23 @@
                             Bugs: 已知问题 → 特性 (feature)
 ```
 
-<br/>
+</details>
 
-## `$ cat manifesto.txt`
+<details>
+<summary><b>$ cat manifesto.txt</b> &nbsp;·&nbsp; 一些不太严肃的信念</summary>
 
 > 写代码是我跟计算机吵架的方式，通常我输。
-> 相信"能跑就行"是第一原则，"优雅"是第二次重构才谈的事。
+> 相信「能跑就行」是第一原则，「优雅」是第二次重构才谈的事。
 > 白天写业务，晚上给自己挖坑，第二天再跳进去修。
+> 顺手给别人的坑也填一填，世界就稍微稳一点。
 
-<br/>
+</details>
 
-## `$ ./run_diagnostics.sh --skills`
-
-<div align="center">
+<details>
+<summary><b>$ ./run_diagnostics.sh --skills</b> &nbsp;·&nbsp; 技能自检</summary>
 
 | 状态 | 技能 | 熟练度 |
-|:---:|:---|:---|
+| :---: | :--- | :--- |
 | 🟢 | JavaScript | 能空手写出十个不同的 bug |
 | 🟢 | TypeScript | 给 bug 也标好了类型 |
 | 🟡 | React | Hooks 用得比朋友还熟 |
@@ -47,8 +112,6 @@
 | 🟢 | CSS | 居中大师，`margin: auto` 永不为奴 |
 | 🟠 | Node.js | 会写后端，但只在前端不够用的时候 |
 | 🟢 | Git | `git push --force` 是一种生活方式（危险） |
-
-</div>
 
 <div align="center">
 
@@ -64,21 +127,24 @@
 
 </div>
 
-<br/>
+</details>
 
-## `$ tail -f achievements.log`
+<details>
+<summary><b>$ tail -f achievements.log</b> &nbsp;·&nbsp; 成就与待办</summary>
 
 ```diff
 + [已解锁] 第一次让 CSS 居中成功，庆祝了一整晚
 + [已解锁] 凌晨三点修好线上 bug，第二天忘了怎么修的
 + [已解锁] 从 Stack Overflow 复制的代码，跑起来了
++ [已解锁] 给 1 Star 的老项目提了第一个被合并的 PR
 - [进行中] 写一份没有 TODO 注释的代码
 - [进行中] 彻底搞懂 CSS 的 z-index 到底在想什么
 ```
 
-<br/>
+</details>
 
-## `$ ./scan_repo.sh --stats`
+<details>
+<summary><b>$ ./scan_repo.sh --stats</b> &nbsp;·&nbsp; 仓库体检报告</summary>
 
 <div align="center">
 
@@ -87,34 +153,26 @@
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=8mc&theme=radical&hide_border=true&background=0D0221&ring=FF00E5&fire=00F0FF&currStreakLabel=FF00E5"/>
-
-</div>
-
-<br/>
-
-## `$ git log --graph --all`
-
-<div align="center">
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=8mc&theme=react-dark&hide_border=true&bg_color=0D0221&color=FF00E5&line=9D00FF&point=00F0FF" width="100%"/>
 
 </div>
 
-<br/>
+</details>
 
-## `$ sudo contact --me`
+<details>
+<summary><b>$ sudo contact --me</b> &nbsp;·&nbsp; 联系入口</summary>
 
 <div align="center">
 
 需要 root 权限才能联系到我，不过这里先留个入口：
 
-![GitHub](https://img.shields.io/badge/GitHub-9D00FF?style=for-the-badge&logo=github&logoColor=white)
-<!-- 取消注释，换成你自己的联系方式 -->
-<!-- ![Email](https://img.shields.io/badge/Email-FF00E5?style=for-the-badge&logo=gmail&logoColor=white) -->
-<!-- ![Twitter](https://img.shields.io/badge/Twitter-00F0FF?style=for-the-badge&logo=twitter&logoColor=black) -->
+[![Blog: bad.news](https://img.shields.io/badge/Blog-bad.news-00F0FF?style=for-the-badge&logo=rss&logoColor=000000)](https://bad.news/)
+[![GitHub: 8mc](https://img.shields.io/badge/GitHub-9D00FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/8mc)
+[![Open to work](https://img.shields.io/badge/Status-hireable-FF00E5?style=for-the-badge)](https://github.com/8mc)
 
 </div>
+
+</details>
 
 <br/>
 
@@ -122,7 +180,7 @@
 
 ```
 > Process finished with exit code 0.
-> Thanks for reading this far — 彩蛋：这行字是我加班时写的。
+> 彩蛋：如果这份 README 也有 Bug，欢迎直接给我提 PR —— 毕竟我刚给别人提了三个。
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:9D00FF,100:FF00E5&height=100&section=footer" />
