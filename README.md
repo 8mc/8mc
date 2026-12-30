@@ -148,8 +148,10 @@ focus      前端 / 交互 / 把奇怪的念头做成能跑的东西
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=8mc&show_icons=true&theme=radical&hide_border=true&bg_color=0D0221&title_color=FF00E5&icon_color=00F0FF&text_color=C9D1D9"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=8mc&layout=compact&theme=radical&hide_border=true&bg_color=0D0221&title_color=FF00E5&text_color=C9D1D9"/>
+![Public Repos](https://img.shields.io/github/repo-count/8mc?style=for-the-badge&color=9D00FF&label=PUBLIC%20REPOS)
+![Commits per Year](https://img.shields.io/github/commit-activity/y/8mc?style=for-the-badge&color=FF00E5&label=COMMITS%2FY)
+![Top Language](https://img.shields.io/github/languages/top/8mc?style=for-the-badge&color=00F0FF&label=TOP%20LANG)
+![Last Push](https://img.shields.io/github/last-commit/8mc/8mc?style=for-the-badge&color=9D00FF&label=LAST%20PUSH)
 
 <br/>
 
