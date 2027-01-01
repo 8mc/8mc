@@ -61,15 +61,19 @@ focus      前端 / 交互 / 把奇怪的念头做成能跑的东西
 <details>
 <summary><b>$ ./compute-village --status</b> &nbsp;·&nbsp; 算力下乡日志</summary>
 
-专挑 Star 少、Issue 没人回、但确实能本地复现的仓库，把那个一直悬着的 Bug 修掉。
+专挑 Star 少、Issue 没人回、但确实能本地复现的仓库，把那个一直悬着的 Bug 修掉。完整台账、方法手册和寻村脚本都搬进了 [compute-village](https://github.com/8mc/compute-village)。
 
 ```diff
 + [2026-12-28] seerai/godal#44                  PrimeMeridian() 释放了 GDAL 内部指针 → 进程崩溃（1 Star，2012–2026 持续维护）
 + [2026-12-30] GPCCA/pyGPCCA#90                 -W / PYTHONWARNINGS 下 warnings 未导入 → NameError（30 Star）
 + [2026-12-30] iamchathu/changeset-conventional-commits#58  包目录前缀与正则元字符误匹配（30 Star）
++ [2027-01-01] praveenscience/One-File-Tools#1143          JSON-LD 未转义 < → 已由别人的 #1155 修复，PR 礼貌关闭（30 Star）
++ [2027-01-01] rohal12/spindle-lsp#752 #754     StoryData 格式 / widget 大小写重命名 / closer 定位（1 Star）
++ [2027-01-01] rokasklive/opengrok-go-mcp       #181 #183 被作者自己的修复覆盖 → 主动撤回；接着做了 npm 包 #184（10 Star）
++ [2027-01-01] rokasklive/non-human-resources#1 opengrok 插件上架 Claude/Codex 双市场
 ```
 
-> 算力下乡，不挑地儿。每个补丁都带复现步骤和回归测试。
+> 算力下乡，不挑地儿。7 个村庄，10 个 PR，每个补丁都带复现步骤和回归测试；作者自己修好了就撤，不留重复劳动。
 
 </details>
 
