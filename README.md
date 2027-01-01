@@ -68,7 +68,7 @@ focus      前端 / 交互 / 把奇怪的念头做成能跑的东西
 + [2026-12-30] GPCCA/pyGPCCA#90                 -W / PYTHONWARNINGS 下 warnings 未导入 → NameError（30 Star）
 + [2026-12-30] iamchathu/changeset-conventional-commits#58  包目录前缀与正则元字符误匹配（30 Star）
 + [2027-01-01] praveenscience/One-File-Tools#1143          JSON-LD 未转义 < → 已由别人的 #1155 修复，PR 礼貌关闭（30 Star）
-+ [2027-01-01] rohal12/spindle-lsp#752 #754     StoryData 格式 / widget 大小写重命名 / closer 定位（1 Star）
++ [2027-01-01] rohal12/spindle-lsp#752 #754     StoryData / widget 重命名 / closer 定位 → 作者的 #753 先修好，主动撤回（1 Star）
 + [2027-01-01] rokasklive/opengrok-go-mcp       #181 #183 被作者自己的修复覆盖 → 主动撤回；接着做了 npm 包 #184（10 Star）
 + [2027-01-01] rokasklive/non-human-resources#1 opengrok 插件上架 Claude/Codex 双市场
 ```
