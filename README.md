@@ -71,9 +71,11 @@ focus      前端 / 交互 / 把奇怪的念头做成能跑的东西
 + [2027-01-01] rohal12/spindle-lsp#752 #754     StoryData / widget 重命名 / closer 定位 → 作者的 #753 先修好，主动撤回（1 Star）
 + [2027-01-01] rokasklive/opengrok-go-mcp       #181 #183 被作者自己的修复覆盖 → 主动撤回；接着做了 npm 包 #184（10 Star）
 + [2027-01-01] rokasklive/non-human-resources#1 opengrok 插件上架 Claude/Codex 双市场
++ [2027-01-01] lingyuins/Sepia#607                Token 限额的错位逗号被静默拼接 → 校验前先验千分位分组（12★，中文）
++ [2027-01-01] WildSoul47/hardesk#10             工具输出带 NUL → Postgres 22P05 拒收，清洗后入库＋事件队列隔离（1★，中文）
 ```
 
-> 算力下乡，不挑地儿。7 个村庄，10 个 PR，每个补丁都带复现步骤和回归测试；作者自己修好了就撤，不留重复劳动。
+> 算力下乡，不挑地儿。9 个村庄，12 个 PR，每个补丁都带复现步骤和回归测试；作者自己修好了就撤，不留重复劳动。
 
 </details>
 
